@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:#f9fafb; color:#111827; }
+a { color: inherit; text-decoration: none; }
+.container { max-width: 1000px; margin: 0 auto; padding: 1rem; }
+nav, footer { background: #111827; color: #fff; }
+nav a { color: #fff; margin-right: 1rem; }
+button { cursor: pointer; padding: 0.5rem 0.75rem; border-radius: 6px; border: none; }
+.card { background:#fff; border:1px solid #e5e7eb; border-radius: 12px; padding: 1rem; }
+input, textarea { padding: 0.5rem; border-radius: 8px; border:1px solid #d1d5db; }
